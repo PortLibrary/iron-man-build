@@ -1,0 +1,13 @@
+{
+  "repo": "ironManiOS",
+  "revision": "3acb4489fa746e353f6b1ecc991657bb5d464b58",
+  "title": "Iron Man",
+  "disc": "1",
+  "media": "3A8D6F4B",
+  "files": [
+    {
+      "path": "default.xex",
+      "sha256": "3e857d04568efd02c4f7b1ca4ab42892932fed0c7eeacdd1c4bd59606af1aaf6"
+    }
+  ]
+}
